@@ -1,0 +1,169 @@
+== pooled slope: d ~ L + C(tier), random intercept per model, n = 2790, models = 10
+             Mixed Linear Model Regression Results
+===============================================================
+Model:              MixedLM   Dependent Variable:   d          
+No. Observations:   2790      Method:               REML       
+No. Groups:         10        Scale:                2611.4885  
+Min. group size:    90        Log-Likelihood:       -14935.1772
+Max. group size:    360       Converged:            Yes        
+Mean group size:    279.0                                      
+---------------------------------------------------------------
+                   Coef.  Std.Err.   z    P>|z|  [0.025  0.975]
+---------------------------------------------------------------
+Intercept         -14.603    2.310 -6.321 0.000 -19.131 -10.075
+C(tier)[T.hard]    23.299    2.370  9.832 0.000  18.654  27.944
+C(tier)[T.medium]   4.961    2.370  2.094 0.036   0.316   9.606
+L                   0.838    0.018 45.724 0.000   0.802   0.874
+Group Var          15.601    0.301                             
+===============================================================
+
+
+== within / between: d ~ L_within + L_between + C(tier), random intercept per model, n = 2790, models = 10
+            Mixed Linear Model Regression Results
+==============================================================
+Model:               MixedLM  Dependent Variable:  d          
+No. Observations:    2790     Method:              REML       
+No. Groups:          10       Scale:               2611.0883  
+Min. group size:     90       Log-Likelihood:      -14936.9147
+Max. group size:     360      Converged:           Yes        
+Mean group size:     279.0                                    
+--------------------------------------------------------------
+                   Coef.  Std.Err.   z    P>|z|  [0.025 0.975]
+--------------------------------------------------------------
+Intercept         -13.244    2.704 -4.898 0.000 -18.544 -7.944
+C(tier)[T.hard]    23.299    2.370  9.832 0.000  18.655 27.943
+C(tier)[T.medium]   4.961    2.370  2.094 0.036   0.317  9.606
+L_within            0.852    0.022 39.160 0.000   0.809  0.894
+L_between           0.809    0.033 24.517 0.000   0.745  0.874
+Group Var          16.399    0.294                            
+==============================================================
+
+
+== sensitivity (a), pooled slope: crossed random intercepts model + scenario, n = 2790
+            Mixed Linear Model Regression Results
+==============================================================
+Model:               MixedLM  Dependent Variable:  d          
+No. Observations:    2790     Method:              REML       
+No. Groups:          1        Scale:               2245.2222  
+Min. group size:     2790     Log-Likelihood:      -14804.7226
+Max. group size:     2790     Converged:           Yes        
+Mean group size:     2790.0                                   
+--------------------------------------------------------------
+                   Coef.  Std.Err.   z    P>|z|  [0.025 0.975]
+--------------------------------------------------------------
+Intercept         -14.524    4.189 -3.467 0.001 -22.734 -6.313
+C(tier)[T.hard]    23.299    5.475  4.256 0.000  12.568 34.030
+C(tier)[T.medium]   4.961    5.475  0.906 0.365  -5.769 15.692
+L                   0.839    0.017 48.104 0.000   0.805  0.874
+model Var          17.033    0.311                            
+scen Var          377.197    1.462                            
+==============================================================
+
+
+== sensitivity (a), within / between: crossed random intercepts model + scenario, n = 2790
+            Mixed Linear Model Regression Results
+==============================================================
+Model:               MixedLM  Dependent Variable:  d          
+No. Observations:    2790     Method:              REML       
+No. Groups:          1        Scale:               2244.5416  
+Min. group size:     2790     Log-Likelihood:      -14806.4018
+Max. group size:     2790     Converged:           Yes        
+Mean group size:     2790.0                                   
+--------------------------------------------------------------
+                   Coef.  Std.Err.   z    P>|z|  [0.025 0.975]
+--------------------------------------------------------------
+Intercept         -13.033    4.433 -2.940 0.003 -21.722 -4.344
+C(tier)[T.hard]    23.299    5.475  4.255 0.000  12.568 34.030
+C(tier)[T.medium]   4.961    5.475  0.906 0.365  -5.770 15.693
+L_within            0.852    0.020 42.237 0.000   0.812  0.891
+L_between           0.807    0.034 24.073 0.000   0.742  0.873
+model Var          18.631    0.326                            
+scen Var          377.274    1.462                            
+==============================================================
+
+
+== sensitivity (b): cluster bootstrap over the 90 scenarios, 1000 resamples, 95% percentile interval
+L: [0.793, 0.897]
+L_within: [0.803, 0.904]
+L_between: [0.748, 0.860]
+
+== sensitivity (c), without phi4-reasoning:plus, pooled slope: n = 2430, models = 9
+            Mixed Linear Model Regression Results
+=============================================================
+Model:              MixedLM  Dependent Variable:  d          
+No. Observations:   2430     Method:              REML       
+No. Groups:         9        Scale:               2494.3381  
+Min. group size:    90       Log-Likelihood:      -12948.0181
+Max. group size:    360      Converged:           Yes        
+Mean group size:    270.0                                    
+-------------------------------------------------------------
+                  Coef.  Std.Err.   z    P>|z|  [0.025 0.975]
+-------------------------------------------------------------
+Intercept         -7.909    2.102 -3.762 0.000 -12.030 -3.789
+C(tier)[T.hard]   20.615    2.482  8.307 0.000  15.751 25.479
+C(tier)[T.medium]  3.194    2.482  1.287 0.198  -1.670  8.058
+L                  0.642    0.036 17.895 0.000   0.572  0.712
+Group Var          1.449    0.104                            
+=============================================================
+
+
+== sensitivity (c), without phi4-reasoning:plus, within / between: n = 2430, models = 9
+            Mixed Linear Model Regression Results
+=============================================================
+Model:              MixedLM  Dependent Variable:  d          
+No. Observations:   2430     Method:              REML       
+No. Groups:         9        Scale:               2493.1722  
+Min. group size:    90       Log-Likelihood:      -12948.5431
+Max. group size:    360      Converged:           Yes        
+Mean group size:    270.0                                    
+-------------------------------------------------------------
+                  Coef.  Std.Err.   z    P>|z|  [0.025 0.975]
+-------------------------------------------------------------
+Intercept         -4.829    3.114 -1.550 0.121 -10.933  1.276
+C(tier)[T.hard]   20.615    2.481  8.309 0.000  15.752 25.478
+C(tier)[T.medium]  3.194    2.481  1.287 0.198  -1.669  8.057
+L_within           0.666    0.039 16.902 0.000   0.589  0.743
+L_between          0.540    0.083  6.472 0.000   0.377  0.704
+Group Var          1.788    0.106                            
+=============================================================
+
+
+== sensitivity (c), without phi4-reasoning:plus, deepseek-r1:8b, pooled slope: n = 2070, models = 8
+            Mixed Linear Model Regression Results
+=============================================================
+Model:              MixedLM  Dependent Variable:  d          
+No. Observations:   2070     Method:              REML       
+No. Groups:         8        Scale:               2675.1248  
+Min. group size:    90       Log-Likelihood:      -11100.7321
+Max. group size:    360      Converged:           Yes        
+Mean group size:    258.8                                    
+-------------------------------------------------------------
+                  Coef.  Std.Err.   z    P>|z|  [0.025 0.975]
+-------------------------------------------------------------
+Intercept         -7.433    2.400 -3.097 0.002 -12.136 -2.729
+C(tier)[T.hard]   20.379    2.785  7.319 0.000  14.922 25.837
+C(tier)[T.medium]  2.965    2.785  1.065 0.287  -2.492  8.423
+L                  0.648    0.049 13.144 0.000   0.551  0.745
+Group Var          0.849    0.108                            
+=============================================================
+
+
+== sensitivity (c), without phi4-reasoning:plus, deepseek-r1:8b, within / between: n = 2070, models = 8
+            Mixed Linear Model Regression Results
+=============================================================
+Model:              MixedLM  Dependent Variable:  d          
+No. Observations:   2070     Method:              REML       
+No. Groups:         8        Scale:               2674.6868  
+Min. group size:    90       Log-Likelihood:      -11101.5353
+Max. group size:    360      Converged:           Yes        
+Mean group size:    258.8                                    
+-------------------------------------------------------------
+                  Coef.  Std.Err.   z    P>|z|  [0.025 0.975]
+-------------------------------------------------------------
+Intercept         -5.083    4.128 -1.231 0.218 -13.174  3.008
+C(tier)[T.hard]   20.379    2.784  7.319 0.000  14.922 25.836
+C(tier)[T.medium]  2.965    2.784  1.065 0.287  -2.492  8.423
+L_within           0.662    0.053 12.385 0.000   0.557  0.767
+L_between          0.559    0.138  4.060 0.000   0.289  0.829
+Group Var          2.507    0.131                            
+=============================================================

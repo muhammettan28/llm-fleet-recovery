@@ -1,0 +1,17 @@
+condition,runs,complete,source_decisions,delayed_decisions,filled,matched_share,stale,guard_rejected,missed,hazard_entries
+delayed random (qwen3:8b) test,90,90,388,393,14,0.964,0,375,105,41
+delayed random (qwen3:8b) val,180,179,756,749,36,0.952,0,738,231,97
+delayed random (ministral-3:14b) test,90,90,381,392,22,0.944,0,370,105,47
+delayed random (ministral-3:14b) val,180,179,751,755,36,0.952,0,714,232,97
+delayed random (nemotron-3-nano:4b) test,90,90,383,389,14,0.964,0,296,105,37
+delayed random (nemotron-3-nano:4b) val,180,179,755,761,45,0.941,0,576,230,86
+delayed C0 (qwen3-8b) test,90,90,530,385,73,0.81,1,0,117,3
+delayed C0 (ministral-3-14b) test,90,90,466,393,50,0.873,0,0,115,1
+delayed C0 (nemotron-3-nano-4b) test,90,90,341,391,89,0.772,2,0,126,9
+delayed C0 (qwen3-14b) test,90,90,293,359,83,0.769,24,0,166,3
+delayed C0 (gemma4-26b) test,90,90,297,350,68,0.806,15,0,165,6
+delayed C0 (gemma4-12b) test,90,90,314,341,37,0.891,26,0,168,4
+delayed C0 (qwen3.5-4b) test,90,90,302,347,48,0.862,36,0,176,3
+delayed C0 (qwen3.5-9b) test,90,89,281,313,54,0.827,20,0,185,3
+delayed C0 (deepseek-r1-8b) test,90,90,273,316,45,0.858,40,0,205,2
+delayed C0 (phi4-reasoning-plus) test,90,89,263,300,37,0.877,35,0,250,1

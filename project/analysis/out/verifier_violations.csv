@@ -1,0 +1,11 @@
+model,decisions,first_invalid,no_answer,constraint_violation,output budget exhausted,JSON or format error,capacity exceeded,spare not activated,task given to a failed robot,rescuer misused,task not movable,unknown robot or task,route mode invalid,hazard budget exceeded,orphan left unassigned
+deepseek-r1:8b,273,247,0,0,242,0,0,0,0,0,0,0,0,0,5
+gemma4:12b,314,239,0,0,224,0,0,0,0,0,0,0,0,0,15
+gemma4:26b,297,113,0,1,61,0,0,1,0,0,0,0,0,0,51
+ministral-3:14b,466,151,0,132,0,0,7,0,1,36,40,35,0,20,19
+nemotron-3-nano:4b,341,126,0,85,13,0,9,11,2,1,62,16,2,1,28
+phi4-reasoning:plus,263,262,262,0,0,0,0,0,0,0,0,0,0,0,0
+qwen3.5:4b,302,204,0,0,199,0,0,0,0,0,0,0,0,0,5
+qwen3.5:9b,281,130,0,3,102,0,0,3,0,0,0,0,0,0,25
+qwen3:14b,293,58,0,9,2,0,3,3,0,0,2,1,0,1,47
+qwen3:8b,530,258,0,258,0,0,124,3,13,34,54,10,0,106,0
